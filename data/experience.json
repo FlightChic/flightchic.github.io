@@ -1,0 +1,134 @@
+{
+  "roles": [
+    {
+      "company": "Hewlett Packard Enterprise (HPE)",
+      "logo": "assets/images/logos/hpe.svg",
+      "title": "Principal Security Engineer",
+      "start": "Oct 2025",
+      "end": "Present",
+      "description": "Lead enterprise multi-cloud security architecture and consulting across AWS, Azure and GCP, building cloud security strategies, reference architectures, standards and roadmaps tied to business and regulatory requirements.",
+      "highlights": [
+        "Secured AWS production with IAM governance, GuardDuty, Security Hub and automated remediation workflows; security incident response time fell 45%.",
+        "Automated secure infrastructure provisioning with Terraform, Ansible, Python and PowerShell, making deployment cycles 85% shorter.",
+        "Built DevSecOps CI/CD pipelines with SonarQube, Trivy and automated policy validation so 100% of deployments pass a security gate before production.",
+        "Designed and hardened multi-AZ EKS clusters with Kubernetes security policies, network segmentation and secrets management; they handled 3x traffic growth securely.",
+        "Cut operational cloud costs 28% with no impact on SLAs through guardrails, encryption enforcement, rightsizing and lifecycle governance.",
+        "Tuned CSPM/CNAPP, SIEM, SOAR and EDR/XDR with centralized observability in Datadog and CloudWatch; alert fatigue dropped 40%."
+      ],
+      "technologies": [
+        "AWS",
+        "EKS",
+        "Terraform",
+        "Ansible",
+        "Python",
+        "PowerShell",
+        "SonarQube",
+        "Trivy",
+        "GuardDuty",
+        "Security Hub",
+        "Datadog"
+      ]
+    },
+    {
+      "company": "VIZIO (Walmart)",
+      "logo": "assets/images/logos/vizio.png",
+      "title": "Staff Security Infrastructure Engineer",
+      "start": "Feb 2022",
+      "end": "Sep 2025",
+      "description": "Ran multi-cloud CSPM, policy-as-code and IAM automation across AWS, Azure and GCP, and presented executive-level security reports and risk assessments.",
+      "highlights": [
+        "Raised the cloud secure score from 30% to 60% in 5 months by finding and fixing misconfigurations across AWS, Azure and GCP, and built a cyber risk roadmap for the remaining gaps.",
+        "Implemented and managed Wiz and Prisma Cloud for CSPM/CNAPP, writing custom policies and rules and partnering with cloud engineering on remediation and incident response.",
+        "Built preventive and detective controls as code: OPA/Rego enforcement policies, Python-based detective controls and cloud threat detection rules.",
+        "Automated the AWS IAM lifecycle with Python and Lambda, enforcing least privilege by attaching and detaching policies by role, with CloudWatch, Boto3 and EventBridge monitoring.",
+        "Integrated security into CI/CD with Wiz CLI IaC scanning across all container registries, plus SAST, DAST and application design reviews aligned with OWASP and CWE/SANS.",
+        "Implemented PingFederate, PingAccess and PingID for enterprise SSO, MFA and API authentication using SAML, OAuth and OpenID Connect."
+      ],
+      "technologies": [
+        "Wiz",
+        "Prisma Cloud",
+        "OPA/Rego",
+        "Python",
+        "AWS Lambda",
+        "PingFederate",
+        "Kubernetes",
+        "Azure AD"
+      ]
+    },
+    {
+      "company": "Petco",
+      "logo": "assets/images/logos/petco.svg",
+      "title": "Director, Amazon Connect / Cloud Contact Center",
+      "start": "Apr 2021",
+      "end": "Oct 2022",
+      "description": "Led Petco's enterprise move from legacy contact center systems to a cloud-native, omnichannel Amazon Connect platform covering Petco and all of its subsidiary brands. Owned architecture, security and compliance design, incident management and infrastructure automation.",
+      "highlights": [
+        "Coordinated Slalom, Deloitte and multiple BPO partners to deploy one omnichannel Amazon Connect platform for 15,000+ customer service agents.",
+        "Designed the architecture on Lambda, Lex, DynamoDB and Kinesis for call routing, real-time sentiment analysis and customer journey orchestration across voice, chat and task channels.",
+        "Built the security framework: end-to-end encryption, PCI-DSS compliant payment flows, RBAC identity governance, access certification reviews and audit logging.",
+        "Built the incident management framework with T1/T2/T3 escalation and automated remediation; P1 resolution time dropped 60% and uptime reached 99.97%.",
+        "Provisioned the environment as code in CloudFormation and Terraform so contact flow changes shipped quickly without weakening controls."
+      ],
+      "technologies": [
+        "Amazon Connect",
+        "AWS Lambda",
+        "Lex",
+        "DynamoDB",
+        "Kinesis",
+        "CloudFormation",
+        "Terraform"
+      ]
+    },
+    {
+      "company": "Makoni Technologies, Inc.",
+      "logo": "assets/images/logos/makoni-technologies.svg",
+      "title": "Cloud Security Architect",
+      "start": "Sep 2020",
+      "end": "Nov 2021",
+      "description": "Designed and implemented AWS and Azure security architectures for Fortune 500 clients, setting security baselines, access controls and compliance frameworks.",
+      "highlights": [
+        "Led security architecture and application design reviews, recommending fixes such as PrivateLink, cross-account roles for S3 access and segregated PCI zones.",
+        "Audited infrastructure and applications against NIST CSF, NIST 800-53/171, ISO, CIS, PCI-DSS, FedRAMP, MITRE ATT&CK and SOC 2, and supplied evidence for annual SOC and PCI audits.",
+        "Built IGA programs with SailPoint IdentityIQ and Saviynt: role mining, RBAC, PAM, least privilege, access certifications and SOD violation detection.",
+        "Replaced service access keys with security roles and automated 90-day key rotation using Lambda with SNS notifications; moved secrets and certificates to KMS, Secrets Manager and ACM.",
+        "Added SonarQube (SAST) and Burp Suite (DAST) to Jenkins pipelines, and kept security posture consistent across 200+ servers with CIS-aligned Ansible playbooks."
+      ],
+      "technologies": [
+        "AWS",
+        "Azure",
+        "SailPoint",
+        "Saviynt",
+        "GuardDuty",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "SonarQube"
+      ]
+    },
+    {
+      "company": "Experian",
+      "logo": "assets/images/logos/experian.svg",
+      "title": "Senior Solutions Architect",
+      "start": "Jan 2018",
+      "end": "Aug 2020",
+      "description": "Led a team of 5 cloud engineers designing secure, PCI-compliant, highly available AWS infrastructure for credit reporting and financial services applications.",
+      "highlights": [
+        "Designed defense-in-depth VPCs with network segmentation, bastion hosts, security groups, WAF and AWS Shield.",
+        "Governed multi-account AWS environments with AWS Organizations, SCPs and Control Tower, applying KMS encryption and data masking to sensitive financial data.",
+        "Deployed multi-AZ, multi-region production environments as code with CloudFormation and Terraform, including automated failover, cross-region replication and disaster recovery.",
+        "Integrated Active Directory and Azure AD with AWS for hybrid identity, and set up PingFederate and PingAccess using SAML, OAuth and OpenID Connect.",
+        "Wrote information security policies and standards aligned with PCI-DSS, SOC 2, ISO 27001, the FTC Safeguards Rule, HIPAA and FedRAMP."
+      ],
+      "technologies": [
+        "AWS",
+        "CloudFormation",
+        "Terraform",
+        "Ansible",
+        "Jenkins",
+        "Kubernetes",
+        "PingFederate",
+        "KMS"
+      ]
+    }
+  ]
+}

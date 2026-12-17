@@ -1,0 +1,37 @@
+{
+  "paragraphs": [
+    "I am a Principal Security Engineer at Hewlett Packard Enterprise, leading multi-cloud security architecture and consulting across AWS, Azure and GCP. I build the strategies, reference architectures, standards and roadmaps that tie security to business and regulatory requirements.",
+    "My focus is security that ships with the platform: DevSecOps pipelines where 100% of deployments pass a security gate, hardened multi-AZ EKS clusters that handled 3x traffic growth, and infrastructure as code that enforces security baselines.",
+    "Earlier roles took me from solutions architecture for PCI-compliant AWS financial services at Experian, through cloud security architecture and identity governance at Makoni Technologies, to leading Petco's move to Amazon Connect for 15,000+ agents and cloud security posture work at VIZIO."
+  ],
+  "highlights": [
+    {
+      "label": "Focus",
+      "value": "Cloud security architecture"
+    },
+    {
+      "label": "Current role",
+      "value": "Principal Security Engineer, HPE"
+    },
+    {
+      "label": "Clouds",
+      "value": "AWS, Azure, GCP"
+    },
+    {
+      "label": "Specialties",
+      "value": "DevSecOps, Zero Trust IAM, Kubernetes"
+    },
+    {
+      "label": "Compliance",
+      "value": "PCI-DSS, SOC 2, NIST, FedRAMP, ISO"
+    },
+    {
+      "label": "Experience",
+      "value": "Cloud and security roles since 2018"
+    },
+    {
+      "label": "Education",
+      "value": "Information Technology, University of the People"
+    }
+  ]
+}

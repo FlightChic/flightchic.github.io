@@ -1,0 +1,39 @@
+{
+  "name": "NoraTiaramina Ayeni-Oke",
+  "title": "Principal Security Engineer, Cloud Security Architecture",
+  "summary": "I design and harden multi-cloud environments across AWS, Azure and GCP, and build the DevSecOps pipelines, Zero Trust identity architectures and security automation that keep them compliant. My work at HPE, VIZIO, Petco, Makoni Technologies and Experian spans cloud security architecture, Kubernetes security, identity governance and compliance.",
+  "readouts": [
+    {
+      "value": "15,000+",
+      "label": "agents on the Amazon Connect platform at Petco"
+    },
+    {
+      "value": "85%",
+      "label": "shorter deployment cycles at HPE"
+    },
+    {
+      "value": "45%",
+      "label": "faster security incident response at HPE"
+    },
+    {
+      "value": "30% → 60%",
+      "label": "cloud secure score in 5 months at VIZIO"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/FlightChic",
+    "linkedin": "https://www.linkedin.com/in/nta-o/"
+  }
+}

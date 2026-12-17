@@ -1,0 +1,233 @@
+{
+  "projects": [
+    {
+      "name": "pipeline-guard",
+      "category": "DevSecOps",
+      "description": "A reusable GitHub Action and CLI that gates pull requests on container-image vulnerabilities and IaC misconfigurations. It posts an annotated PR comment with a risk score and opens auto-fix branches for mechanical remediations.",
+      "highlights": [
+        "Severity-weighted risk score (CRITICAL 20, HIGH 10, MEDIUM 4, LOW 1) compared against a configurable threshold.",
+        "Demo scan of vulnerable fixtures is blocked with a risk score of 179 across 21 findings, 7 of them mechanically fixable."
+      ],
+      "technologies": [
+        "Python",
+        "GitHub Actions",
+        "Trivy",
+        "Terraform",
+        "Kubernetes",
+        "Rego"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/pipeline-guard"
+      },
+      "image": "assets/images/projects/pipeline-guard.svg",
+      "hero": {
+        "src": "assets/images/projects/pipeline-guard-hero.jpg",
+        "alt": "pipeline-guard — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "leastpriv",
+      "category": "Cloud IAM",
+      "description": "A Go tool that generates minimal AWS IAM policies from CloudTrail activity and proves each result is never broader than the original grant. It runs offline with the standard library only.",
+      "highlights": [
+        "Embedded action catalog covering 12 services and 208 actions."
+      ],
+      "technologies": [
+        "Go",
+        "AWS IAM",
+        "CloudTrail",
+        "Policy engine",
+        "Least privilege"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/leastpriv"
+      },
+      "image": "assets/images/projects/leastpriv.svg",
+      "hero": {
+        "src": "assets/images/projects/leastpriv-hero.jpg",
+        "alt": "leastpriv — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "blastgraph",
+      "category": "Cloud IAM",
+      "description": "Cloud IAM analysis that builds a privilege graph and finds multi-hop escalation paths to crown-jewel resources, then ranks which single permission removal breaks the most paths.",
+      "highlights": [
+        "Sample estate of 14 principals, 19 privilege edges and 3 crown jewels yields 6 attack paths.",
+        "Removing the top-ranked single edge eliminates 6 of 6 paths."
+      ],
+      "technologies": [
+        "TypeScript",
+        "SQLite",
+        "Recursive SQL",
+        "AWS IAM",
+        "Graph analysis"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/blastgraph",
+        "demo": "https://FlightChic.github.io/blastgraph/"
+      },
+      "image": "assets/images/projects/blastgraph.svg",
+      "hero": {
+        "src": "assets/images/projects/blastgraph-hero.jpg",
+        "alt": "blastgraph — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "admitly",
+      "category": "Kubernetes security",
+      "description": "A Kubernetes validating and mutating admission webhook with a CEL policy engine, Audit and Enforce modes, securityContext defaulting and cosign-compatible image signature verification. Experimental and not yet run on a production cluster.",
+      "highlights": [
+        "Per-policy Audit or Enforce mode lets a policy roll out by watching what it would have blocked.",
+        "Tested against golden AdmissionReview v1 fixtures and a real kube-apiserver (envtest)."
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes",
+        "CEL",
+        "Admission control",
+        "Cosign",
+        "Ed25519"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/admitly"
+      },
+      "image": "assets/images/projects/admitly.svg",
+      "hero": {
+        "src": "assets/images/projects/admitly-hero.jpg",
+        "alt": "admitly — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "netreach",
+      "category": "Cloud network security",
+      "description": "A Go network reachability analyser for AWS-style VPC snapshots. It uses interval arithmetic over CIDR and port ranges to explain exactly why traffic is allowed or blocked, naming the rule behind each verdict.",
+      "highlights": [
+        "Computes the exact set of admitted flows instead of sampling a space of about 3.7 × 10^19 flows.",
+        "Six hand-built fixtures verified against hand-derived ground truth."
+      ],
+      "technologies": [
+        "Go",
+        "AWS VPC",
+        "Security groups",
+        "Network ACLs",
+        "NAT gateway"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/netreach"
+      },
+      "image": "assets/images/projects/netreach.svg",
+      "hero": {
+        "src": "assets/images/projects/netreach-hero.jpg",
+        "alt": "netreach — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "keylineage",
+      "category": "Incident response",
+      "description": "A Python tool for cloud incident responders that traces a leaked AWS access key through CloudTrail. It finds the credentials the key spawned, summarises data reads, catalogues persistence and produces a ranked containment checklist.",
+      "highlights": [
+        "Follows lineage through AssumeRole, CreateAccessKey, GetSessionToken and console logins.",
+        "Bundled synthetic demo covers 20,000 events over 10 days."
+      ],
+      "technologies": [
+        "Python",
+        "AWS CloudTrail",
+        "AWS STS",
+        "IAM",
+        "YAML"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/keylineage"
+      },
+      "image": "assets/images/projects/keylineage.svg",
+      "hero": {
+        "src": "assets/images/projects/keylineage-hero.jpg",
+        "alt": "keylineage — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "controlmap",
+      "category": "Compliance automation",
+      "description": "SOC 2 evidence automation that collects exports from GitHub, AWS, identity and HR systems, evaluates YAML controls mapped to the Trust Services Criteria and builds a hashed evidence package an auditor can verify.",
+      "highlights": [
+        "22 built-in rules and 6 built-in collectors, with an ISO/IEC 27001:2022 Annex A crosswalk.",
+        "Controls validated against 61 TSC criteria ids and 93 Annex A controls."
+      ],
+      "technologies": [
+        "Python",
+        "SOC 2",
+        "ISO 27001",
+        "AWS",
+        "GitHub",
+        "Ed25519"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/controlmap"
+      },
+      "image": "assets/images/projects/controlmap.svg",
+      "hero": {
+        "src": "assets/images/projects/controlmap-hero.jpg",
+        "alt": "controlmap — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "provenance-gate",
+      "category": "Supply chain security",
+      "description": "A SLSA provenance verifier that checks attestations against policy, then rebuilds the artifact and diffs it to prove the binary came from the reviewed source rather than trusting the attestation.",
+      "highlights": [
+        "Rejects with 9 specific reason codes, including DIGEST_MISMATCH, WRONG_BUILDER and NOT_REPRODUCIBLE.",
+        "Covered by 19 tests across each tamper class."
+      ],
+      "technologies": [
+        "Python",
+        "SLSA",
+        "in-toto",
+        "HMAC-SHA256",
+        "Reproducible builds"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/provenance-gate",
+        "demo": "https://FlightChic.github.io/provenance-gate/"
+      },
+      "image": "assets/images/projects/provenance-gate.svg",
+      "hero": {
+        "src": "assets/images/projects/provenance-gate-hero.jpg",
+        "alt": "provenance-gate — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "driftlens",
+      "category": "Kubernetes security",
+      "description": "A Go library and CLI that classifies drift between Git desired state and live Kubernetes objects, separating pending Git changes from manual edits, hot-patches, conflicts and server defaults.",
+      "highlights": [
+        "Attributes each difference to field managers using server-side-apply ownership from managedFields.",
+        "Exit codes let CI fail on hand-edited clusters but not on clusters merely behind Git."
+      ],
+      "technologies": [
+        "Go",
+        "Kubernetes",
+        "GitOps",
+        "OpenAPI",
+        "Kustomize"
+      ],
+      "links": {
+        "source": "https://github.com/FlightChic/driftlens"
+      },
+      "image": "assets/images/projects/driftlens.svg",
+      "hero": {
+        "src": "assets/images/projects/driftlens-hero.jpg",
+        "alt": "driftlens — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

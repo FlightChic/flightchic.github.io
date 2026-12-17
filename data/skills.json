@@ -1,0 +1,98 @@
+{
+  "groups": [
+    {
+      "name": "Cloud Platforms",
+      "items": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "AWS Organizations",
+        "Control Tower",
+        "Amazon Connect"
+      ]
+    },
+    {
+      "name": "Cloud Security",
+      "items": [
+        "CSPM/CNAPP",
+        "Wiz",
+        "Prisma Cloud",
+        "GuardDuty",
+        "Security Hub",
+        "Microsoft Defender",
+        "KMS",
+        "WAF"
+      ]
+    },
+    {
+      "name": "Identity & Access",
+      "items": [
+        "Zero Trust",
+        "IAM",
+        "PingFederate",
+        "SailPoint",
+        "Saviynt",
+        "Okta ASA",
+        "SAML",
+        "OAuth",
+        "OpenID Connect"
+      ]
+    },
+    {
+      "name": "DevSecOps",
+      "items": [
+        "SonarQube",
+        "Trivy",
+        "Burp Suite",
+        "Jenkins",
+        "OPA/Rego",
+        "SAST",
+        "DAST"
+      ]
+    },
+    {
+      "name": "Infrastructure as Code",
+      "items": [
+        "Terraform",
+        "CloudFormation",
+        "Ansible",
+        "Python",
+        "PowerShell"
+      ]
+    },
+    {
+      "name": "Containers",
+      "items": [
+        "Kubernetes",
+        "EKS",
+        "Docker",
+        "CIS benchmarks"
+      ]
+    },
+    {
+      "name": "Monitoring & Detection",
+      "items": [
+        "SIEM",
+        "SOAR",
+        "EDR/XDR",
+        "Datadog",
+        "CloudWatch",
+        "SumoLogic",
+        "Tenable"
+      ]
+    },
+    {
+      "name": "Compliance",
+      "items": [
+        "PCI-DSS",
+        "SOC 2",
+        "NIST CSF",
+        "NIST 800-53",
+        "ISO 27001",
+        "FedRAMP",
+        "HIPAA",
+        "MITRE ATT&CK"
+      ]
+    }
+  ]
+}
